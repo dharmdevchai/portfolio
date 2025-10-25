@@ -1,0 +1,114 @@
+<main>
+  <aside class="sidebar" [ngClass]="{'active': isSidebarActive}">
+    <div class="sidebar-info">
+      <figure class="avatar-box">
+        <img src="../assets/img/dharmdev.jpg" alt="dharmdev Chai" width="80" style="border-radius: 20%;" />
+      </figure>
+
+      <div class="info-content">
+        <span class="name" title="Dharmdev Chai">Dharmdev Chai</span>
+        <p class="title">Web and Desktop App Developer</p>
+      </div>
+
+      <button class="info_more-btn" (click)="toggleInfoVisibility()">
+        <span>Show Contacts</span>
+        <fa-icon [icon]="faChevronDown" class="fa-chervon-icon"></fa-icon>
+      </button>
+    </div>
+    <div class="sidebar-info_more"  [ngClass]="{'active': isSidebarActive}">
+      <div class="separator"></div>
+
+      <div class="contacts-list">
+        <div class="contact-item">
+          <div class="icon-box">
+            <fa-icon [icon]="faEnvelope" class="fa-email-icon"></fa-icon>
+          </div>
+
+          <div class="contact-info">
+            <p class="contact-title">Email</p>
+            <span class="contact-link"><a href="mailto:dharmdevchai1st@gmail.com" style="color:#f9f9f9;text-decoration: none;">dharmdevchai1st&#64;gmail.com</a></span>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="icon-box">
+            <fa-icon [icon]="faPhone" class="fa-phone-icon"></fa-icon>
+          </div>
+
+          <div class="contact-info">
+            <p class="contact-title">Phone</p>
+            <span class="contact-link"><a href="tel:+9779817535102" style="color:#f9f9f9;text-decoration: none;">+977-9817535102</a></span>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="icon-box">
+            <fa-icon [icon]="faCalendar" class="fa-calendar-icon"></fa-icon>
+          </div>
+
+          <div class="contact-info">
+            <p class="contact-title">Date of Birth</p>
+
+            <time datetime="2002-01-18">Jan 18, 2002</time>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="icon-box">
+            <fa-icon [icon]="faLocation" class="fa-location-icon"></fa-icon>
+          </div>
+
+          <div class="contact-info">
+            <p class="contact-title">Location</p>
+            <address>Changunarayan-4, Bhaktpur, Nepal</address>
+          </div>
+        </div>
+      </div>
+
+      <div class="separator"></div>
+
+      <div class="social-list">
+        <div class="social-item">
+          <a href="https://www.linkedin.com/in/dharmdev-chai-692816258/" target="_blank" class="social-link">
+            <fa-icon [icon]="linkedin" class="fa-location-icon"></fa-icon>
+          </a>
+        </div>
+        <div class="social-item">
+          <a href="https://www.facebook.com/dharmdev.chai" class="social-link" target="_blank">
+            <fa-icon [icon]="facebook" class="fa-location-icon"></fa-icon>
+          </a>
+        </div>
+
+        <div class="social-item">
+          <a href="https://www.instagram.com/dharmdev.chai" class="social-link" target="_blank">
+            <fa-icon [icon]="insta" class="fa-location-icon"></fa-icon>
+          </a>
+        </div>
+
+        <div class="social-item">
+          <a href="https://github.com/dharmdevchai" class="social-link"  target="_blank" download>
+            <fa-icon [icon]="github" class="fa-location-icon"></fa-icon>
+
+          </a>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <div class="main-content">
+    <nav class="navbar">
+      <button class="navbar-link " routerLinkActive="active_nav" routerLink=""
+        [routerLinkActiveOptions]="{ exact: true }">About</button>
+      <button class="navbar-link " routerLinkActive="active_nav" routerLink="projects"
+        [routerLinkActiveOptions]="{ exact: true }">Projects</button>
+      <button class="navbar-link" routerLinkActive="active_nav" routerLink="resume"
+        [routerLinkActiveOptions]="{ exact: true }">Resume</button>
+      <button class="navbar-link" routerLinkActive="active_nav" routerLink="contact"
+      [routerLinkActiveOptions]="{ exact: true }">Contact</button>
+    </nav>
+    <article>
+      <router-outlet></router-outlet>
+    </article>
+
+  </div>
+</main>
